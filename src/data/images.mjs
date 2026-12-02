@@ -39,11 +39,6 @@ export const clientImages = [
   /* Project photographs — the client's own completed work. One per project on
      the Projects page; see photos/projects/README.md. */
   {
-    file: 'project-classical-villa.jpeg',
-    source: 'photos/projects/classical-villa.jpg',
-    alt: 'Classical villa with columned portico and ornamental gate',
-  },
-  {
     file: 'project-arched-residence.jpeg',
     source: 'photos/projects/arched-residence.jpg',
     alt: 'Residence with a tall arched entrance and carved jaali screens',

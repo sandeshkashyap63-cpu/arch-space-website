@@ -21,14 +21,6 @@ export const projects = [
   /* The client's own completed projects. Location is the state only — never a
      street, sector or town. */
   {
-    slug: 'classical-villa',
-    name: 'Classical Villa',
-    meta: 'Haryana',
-    category: 'residential',
-    featured: true,
-    image: { local: 'project-classical-villa.jpeg', alt: 'Classical villa with columned portico and ornamental gate' },
-  },
-  {
     slug: 'arched-residence',
     name: 'Arched Residence',
     meta: 'Punjab',

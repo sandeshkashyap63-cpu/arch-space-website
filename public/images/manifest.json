@@ -68,23 +68,6 @@
       ],
       "aspect": 0.7467
     },
-    "project-classical-villa.jpeg": {
-      "base": "project-classical-villa",
-      "alt": "Classical villa with columned portico and ornamental gate",
-      "width": 2000,
-      "height": 1375,
-      "widths": [
-        480,
-        768,
-        1024,
-        1440,
-        2000
-      ],
-      "formats": [
-        "jpeg"
-      ],
-      "aspect": 0.6875
-    },
     "project-arched-residence.jpeg": {
       "base": "project-arched-residence",
       "alt": "Residence with a tall arched entrance and carved jaali screens",
